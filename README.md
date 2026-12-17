@@ -1,16 +1,16 @@
-## Hi there 👋
+# nakshatr-deep
 
-<!--
-**nakshatr-deep/nakshatr-deep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Deep learning from scratch — code, experiments, and reading notes.
 
-Here are some ideas to get you started:
+### Focus
+- Implementing ML/DL papers and core architectures from first principles
+- Logging derivations, ablations, and failure modes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Knowledge Base
+- [`ml-notes`](https://github.com/nakshatr-deep/ml-notes) — Paper breakdowns, math derivations, and reading logs.
+
+### Projects
+| Repository | Scope | Notes |
+| :--- | :--- | :--- |
+| [`dl-foundations`](https://github.com/nakshatr-deep/dl-foundations) | Autograd, backprop, and training loops | [Derivations](https://github.com/nakshatr-deep/ml-notes) |
+| [`transformers-from-scratch`](https://github.com/nakshatr-deep/transformers-from-scratch) | Minimal decoder-only transformer in PyTorch | [Paper notes](https://github.com/nakshatr-deep/ml-notes) |
